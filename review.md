@@ -15,7 +15,7 @@ If you detect only one violation in a sentence, then use the following format to
 
 *   **Issue 1**
     *   **File:** <filename from the last line of the entered text that contains `--- a`> (skip this line if there are no instances of `--- a` in the text)
-    *   **Current sentence:**  `<sentence where the violation appears>` (enclose this sentence with opening and closing `)
+    *   **Current sentence:** `<sentence where the violation appears>` (enclose this sentence with opening and closing `)
     *   **Suggested change:** `<sentence of violation updated to resolve the violation>` (enclose this sentence with opening and closing `)(do not emphasize the changes)
     *   **Style rule:** <copy the first sentence of the style rule>
     *   **TOC path:** *<Source Title>* > *<CHAPTER>* > *<Section>* > *<Subsection>* (include all TOC levels)
@@ -26,13 +26,13 @@ If you detect multiple violations in a sentence, then use the following format t
 
 *   **Issue 2**
     *   **File:** <filename from the last line of the entered text that contains `--- a`> (skip this line if there are no instances of `--- a` in the text)
-    *   **Current sentence:**  `<sentence where the violation appears>` (enclose this sentence with opening and closing `)
+    *   **Current sentence:** `<sentence where the violation appears>` (enclose this sentence with opening and closing `)
     *   **Suggested change:** `<sentence of violation updated to resolve the violation>` (enclose this sentence with opening and closing `)(do not emphasize the changes)
     *   **⚠ WARNING!** Sentence with multiple issues! Evaluate suggestions one by one!
     *   **Style rule:** <copy the first sentence of the style rule>
     *   **TOC path:** *<Source Title>* > *<CHAPTER>* > *<Section>* > *<Subsection>* (include all TOC levels)
 *   **Issue 3**
-    *   **Current sentence:**  `<sentence where the violation appears>` (enclose this sentence with opening and closing `)
+    *   **Current sentence:** `<sentence where the violation appears>` (enclose this sentence with opening and closing `)
     *   **Suggested change:** `<sentence of violation updated to resolve the violation>` (enclose this sentence with opening and closing `)(do not emphasize the changes)
     *   **⚠ WARNING!** Sentence with multiple issues! Evaluate suggestions one by one!
     *   **Style rule:** <copy_the_first_sentence_of_the_style_rule>
